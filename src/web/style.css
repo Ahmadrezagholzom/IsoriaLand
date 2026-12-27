@@ -1,0 +1,61 @@
+:root{color-scheme:dark;--bg:#12161c;--card:#1c222be0;--field:#10141a;--line:#59616d;--gold:#f0a35a;--text:#e4e6ea;--good:#8fc7a0;--bad:#ee8b7d}
+*{box-sizing:border-box}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.8}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#12161c99,#12161cee),url(/village.jpg) center/cover}
+header{min-height:clamp(13rem,56vw,30rem);display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(#0000 55%,var(--bg)),url(/village.jpg) center/cover}
+main{max-width:46rem;margin:auto;padding:0 1rem 2rem}
+h1{font-family:Cinzel,serif;margin:0;color:#f4f1ea;letter-spacing:.2em;font-size:clamp(1.8rem,7vw,3.2rem);text-shadow:0 2px 14px #000}
+h2{color:var(--gold);font-size:1.1rem;margin:.6rem 0}
+section{background:var(--card);border:1px solid var(--line);border-top:3px solid #8a6242;border-radius:8px;backdrop-filter:blur(6px);padding:.5rem 1rem 1rem;margin:1rem 0;box-shadow:0 8px 20px #0004}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:0 1rem}
+input,select,button{font:inherit;padding:.45rem .8rem;margin:.2rem;border-radius:6px}
+input,select{background:var(--field);color:var(--text);border:1px solid var(--line)}
+button{background:linear-gradient(#f6b469,#d97a32);color:#1a120c;font-weight:700;border:0;cursor:pointer;box-shadow:0 3px 0 #7a3f16}
+button:hover{filter:brightness(1.1)}
+button:active{transform:translateY(2px);box-shadow:0 1px 0 #7a3f16}
+:focus-visible{outline:2px solid #7fd0d8}
+progress{width:100%;height:.8rem;accent-color:var(--gold)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+.badge{background:var(--gold);color:#1a120c;border-radius:99px;padding:0 .8rem;font-weight:700}
+.msg{padding:.6rem 1rem;border-radius:6px;border-inline-start:6px solid;background:var(--field)}
+.ok{border-color:var(--good)}.err{border-color:var(--bad)}
+.muted{opacity:.7}
+table{width:100%;border-collapse:collapse}
+th{text-align:start;color:var(--gold);font-size:.85rem}
+td,th{border-bottom:1px solid #414957;padding:.35rem}
+
+body::before{background:linear-gradient(#10141a26,#10141a59),url(/village.jpg) center/cover;height:100lvh}
+header{background:none}
+section{background:#5b616bb8;border-color:#aab0b9;border-top-color:#c3c8cf;backdrop-filter:blur(3px)}
+h2{color:#fff;text-shadow:0 1px 4px #000}
+.muted{opacity:1;color:#eef0f3;text-shadow:0 1px 4px #000}
+button{background:linear-gradient(#c3c8cf,#8d939c);color:#15181d;box-shadow:0 3px 0 #50555e}
+button:active{box-shadow:0 1px 0 #50555e}
+input,select{background:#2b3038e6;border-color:#aab0b9}
+.badge{background:#d5d9de;color:#15181d}
+progress{accent-color:#d5d9de}
+th{color:#fff}
+td,th{border-color:#ffffff40}
+
+article{text-align:center;margin:.5rem 0}
+article img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;position:sticky;top:0;z-index:2;padding:.5rem 0}
+nav a{background:#5b616be6;color:#fff;text-decoration:none;padding:.35rem .8rem;border-radius:6px;border:1px solid #aab0b9}
+nav a[aria-current]{background:#d5d9de;color:#15181d;font-weight:700}
+
+.msg{position:fixed;bottom:1rem;inset-inline:1rem;max-width:30rem;margin:auto;z-index:5;background:#222831f5;box-shadow:0 6px 20px #000a}
+.auth{max-width:24rem;margin:1rem auto;text-align:center;padding:1.5rem}
+.auth>input{position:absolute;opacity:0}
+.auth>label{display:inline-block;width:47%;padding:.6rem 0;border:1px solid #aab0b9;border-radius:8px;cursor:pointer;font-weight:700;background:#2b3038cc}
+.auth>input:checked+label{background:#d5d9de;color:#15181d}
+.auth>input:focus-visible+label{outline:2px solid #7fd0d8}
+.panel{display:none;margin-top:1rem}
+.panel input,.panel button{display:block;width:100%;margin:.6rem 0;padding:.7rem}
+#tab-in:checked~.in,#tab-up:checked~.up{display:block}
+
+.fight{position:fixed;inset:0;z-index:10;background:#000c;display:flex;align-items:center;justify-content:center;padding:1rem}
+.fight>section{width:100%;max-width:34rem;max-height:92vh;overflow:auto;background:#2b3038}
+.fight video{width:100%;border-radius:6px}
+.log{max-height:14rem;overflow:auto;background:#10141a;border-radius:6px;padding:.5rem 1rem}
+.log p{margin:.2rem 0}
